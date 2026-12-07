@@ -1,0 +1,11 @@
+fastapi>=0.110,<1.0
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+pydantic>=2.6
+python-dotenv>=1.0
+pymupdf>=1.23
+sentence-transformers>=2.6
+chromadb>=0.4.24
+rank-bm25>=0.2.2
+numpy>=1.26
+requests>=2.31
